@@ -1,5 +1,3 @@
-## Docker Usage
-
 The Dockerfile file uses multiple build stages to support 4 different applications CPU-Only, NVIDIA-GPU, Intel-GPU, and AMD-GPU.
 
 It is highly recommended to run the container with the `/root/.chia` directory mapped to a local volume for persistant storage of the database and config files
